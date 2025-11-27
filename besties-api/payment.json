@@ -1,0 +1,49 @@
+{
+  "entity": "event",
+  "account_id": "acc_E0LCIeIFfjPAwI",
+  "event": "payment.failed",
+  "contains": [
+    "payment"
+  ],
+  "payload": {
+    "payment": {
+      "entity": {
+        "id": "pay_QaoV38MHcuuEvu",
+        "entity": "payment",
+        "amount": 50000,
+        "currency": "INR",
+        "status": "failed",
+        "order_id": "order_QaoUsPmFV5D2EG",
+        "invoice_id": null,
+        "international": false,
+        "method": "upi",
+        "amount_refunded": 0,
+        "refund_status": null,
+        "captured": false,
+        "description": "React course",
+        "card_id": null,
+        "bank": null,
+        "wallet": null,
+        "vpa": "failure@razorpay",
+        "email": "wapinstitution@gmail.com",
+        "contact": "+919472395194",
+        "notes": [],
+        "fee": null,
+        "tax": null,
+        "error_code": "BAD_REQUEST_ERROR",
+        "error_description": "Payment was unsuccessful due to a temporary issue. If amount got deducted, it will be refunded within 5-7 working days.",
+        "error_source": "gateway",
+        "error_step": "payment_response",
+        "error_reason": "payment_failed",
+        "acquirer_data": {
+          "rrn": null
+        },
+        "created_at": 1748536738,
+        "upi": {
+          "vpa": "failure@razorpay"
+        }
+      }
+    }
+  },
+  "created_at": 1748536739
+}
